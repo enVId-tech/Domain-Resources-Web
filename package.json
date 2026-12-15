@@ -11,17 +11,17 @@
     "ncu": "npx npm-check-updates -u && npm install"
   },
   "dependencies": {
-    "next": "16.4.6",
+    "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "sass": "^1.108.2"
+    "sass": "^1.109.0"
   },
   "devDependencies": {
     "@types/node": "^26",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^10",
-    "eslint-config-next": "16.4.6",
+    "eslint-config-next": "16.5.1",
     "typescript": "~6.0.3"
   }
 }
